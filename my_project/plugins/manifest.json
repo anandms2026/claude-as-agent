@@ -1,0 +1,22 @@
+{
+  "name": "my-plugin",
+  "version": "1.0.0",
+  "description": "Sample Claude Code plugin demonstrating transformation utilities and custom commands.",
+  "entry": "my-plugin/index.js",
+  "author": "my-project team",
+  "permissions": [
+    "read_files",
+    "write_files",
+    "run_bash"
+  ],
+  "commands": [
+    {
+      "name": "transform",
+      "description": "Apply a named transformation to the selected text or file",
+      "usage": "/transform <transformation-name> [target]"
+    }
+  ],
+  "hooks": {
+    "onFileWrite": "my-plugin/index.js#onFileWrite"
+  }
+}
